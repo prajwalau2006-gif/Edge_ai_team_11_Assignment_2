@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+pdf_p*.png
+*.tmp
+.vscode/
+.idea/
+Edge_ai_team_11_Assignment_2_Complete.zip
