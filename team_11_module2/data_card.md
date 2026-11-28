@@ -1,0 +1,21 @@
+# Data Card: Team 11 (`GigaChad`) — Doorbell Audio Feature Dataset
+
+- **Dataset File:** `team_11_dataset.npz` (Team 11, AI255TBD Edge AI Module 2)
+- **Source & Generation:** Synthesised speech clips generated deterministically from `speech_pool.npz` via `team_audio.py` (`team=11`), simulating Team 11's doorbell room (regulator whine at **6739.84 Hz**, 50 Hz mains hum, Gaussian room noise std ~0.00748). Six classes: `on`, `off`, `stop`, `go`, `_unknown`, `_silence` (24 one-second clips per class = 144 clips = 144 seconds total).
+- **Stream & Feature Settings:**
+  - Sampling rate: `16,000 Hz`, anti-alias filter ON (`antialias=True`)
+  - Format & Scale: `int16` (`fmt="i16"`), `scale=1.0`, `samples_per_packet=320`
+  - Link: `COM3` (CH343 UART bridge) at `921,600` baud, `speed=1.0` (real time)
+  - Storage: `store="psram"` (4,608,000 bytes) + persisted to LittleFS Flash (`/rec.bin`)
+  - Features computed on ESP32-S3: `win=480` (30 ms), `hop=320` (20 ms), `nfft=512`, `mels=40` HTK log-mel (`10*log10`), `mfcc=0`
+- **Frames & Class Distribution:**
+  - Raw stream frames received: **7,199** (`49` pure frames inside each 1 s clip + `143` boundary frames straddling two adjacent clips)
+  - Straddling policy: **Dropped 143 straddling frames** (`first_sample // 16000 != (first_sample + 479) // 16000`) so no frame mixes audio from two different word clips
+  - Pure frames saved: **7,056** (`1,176` frames per class across all 6 classes; 49 frames/clip)
+  - Arrays in `.npz`: `features (7056, 40) float32`, `labels (7056,)`, `clip_id (7056,) int32`, `first_sample (7056,) int64`
+- **Loss Accounting & Integrity:**
+  - `packets_sent = 7,200` (`+1 END` = `frames_ok = 7,201`), `seq_gaps = 0`, `bad_crc = 0`, `dup = 0`, `uart_errors = 0`, `samples = 2,304,000`, `stored = 4,608,000`, `store_full = 0`, `expected_features = 7,199`, `lost_features = 0`, `bad_crc_back = 0`.
+  - Firmware verified with `skip=(10, 11, 200)`: sequence gaps detected all 3 missing packets and `samplePos` tracking preserved `shift = 0` samples on all post-gap `first_sample` indices.
+- **Known Limitations & Intended / Prohibited Uses:**
+  - Synthetic TTS voices with fixed team-specific 6740 Hz tone (clearly visible in mel bands 37–38); single-word isolated utterances with fixed 1 s framing.
+  - Suitable for evaluating edge feature extraction fidelity and small keyword-spotting baselines; **not** suitable for training production multi-speaker far-field wake-word detectors or non-command general ASR.

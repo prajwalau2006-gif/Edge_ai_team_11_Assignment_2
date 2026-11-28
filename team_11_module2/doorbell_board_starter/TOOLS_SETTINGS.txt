@@ -1,0 +1,13 @@
+Arduino IDE 2.3.10 + esp32 by Espressif Systems (v3.3.12)
+-------------------------------------------------------------------
+Board:              ESP32S3 Dev Module
+USB CDC On Boot:    Enabled
+CPU Frequency:      240MHz (WiFi)
+Flash Mode:         QIO 80MHz
+Flash Size:         16MB (128Mb)
+PSRAM:              OPI PSRAM
+Partition Scheme:   Custom  (uses doorbell_board_starter/partitions.csv: 2MB App + 13.87MB LittleFS)
+Upload Mode:        UART0 / Hardware CDC
+Upload Speed:       921600
+USB Mode:           Hardware CDC and JTAG
+Ports verified:     COM3 (CH343 UART bridge), COM10 (Native USB CDC)
