@@ -1,0 +1,29 @@
+{
+  "info_after_replug": {
+    "cpu_mhz": 240,
+    "heap_free": 288044,
+    "heap_largest": 233460,
+    "psram_size": 8388608,
+    "psram_free": 8350688,
+    "psram_largest": 8257524,
+    "flash_chip": 16777216,
+    "fs_total": 14548992,
+    "fs_used": 4628480,
+    "stored": 0,
+    "where": "none"
+  },
+  "psram_crc_after_replug": {
+    "where": "psram",
+    "n": 0,
+    "crc": 0
+  },
+  "flash_crc_after_replug": {
+    "where": "flash",
+    "n": 4608000,
+    "crc": 1286328173
+  },
+  "dumped_bytes": 4608000,
+  "dumped_crc": "4cabcf6d",
+  "expected_crc": "4cabcf6d",
+  "match": true
+}

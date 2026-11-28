@@ -1,0 +1,91 @@
+{
+  "team": 11,
+  "port": "COM3",
+  "aliasing": {
+    "clip_id": 120,
+    "peak_48k_hz": 6740.0,
+    "peak_48k_db": -25.59,
+    "peak_8k_no_aa_hz": 1260.0,
+    "peak_8k_no_aa_db": -25.57,
+    "predicted_alias_hz": 1260.0,
+    "peak_8k_aa_hz": 2437.0,
+    "peak_8k_aa_db": -72.29
+  },
+  "sqnr": [
+    {
+      "bits": 16,
+      "S": 1.0,
+      "word_sqnr_db": 75.39,
+      "word_clipped_pct": 0.0,
+      "silence_sqnr_db": 72.85,
+      "silence_clipped_pct": 0.0
+    },
+    {
+      "bits": 8,
+      "S": 1.0,
+      "word_sqnr_db": 27.14,
+      "word_clipped_pct": 0.0,
+      "silence_sqnr_db": 24.56,
+      "silence_clipped_pct": 0.0
+    },
+    {
+      "bits": 8,
+      "S": 0.5,
+      "word_sqnr_db": 33.13,
+      "word_clipped_pct": 0.0,
+      "silence_sqnr_db": 30.61,
+      "silence_clipped_pct": 0.0
+    },
+    {
+      "bits": 8,
+      "S": 0.25,
+      "word_sqnr_db": 24.17,
+      "word_clipped_pct": 0.419,
+      "silence_sqnr_db": 36.72,
+      "silence_clipped_pct": 0.0
+    },
+    {
+      "bits": 8,
+      "S": 0.15,
+      "word_sqnr_db": 13.76,
+      "word_clipped_pct": 1.656,
+      "silence_sqnr_db": 41.13,
+      "silence_clipped_pct": 0.0
+    },
+    {
+      "bits": 8,
+      "S": 0.1,
+      "word_sqnr_db": 9.89,
+      "word_clipped_pct": 3.406,
+      "silence_sqnr_db": 44.61,
+      "silence_clipped_pct": 0.0
+    },
+    {
+      "bits": 8,
+      "S": 0.05,
+      "word_sqnr_db": 6.23,
+      "word_clipped_pct": 26.538,
+      "silence_sqnr_db": 19.41,
+      "silence_clipped_pct": 21.8
+    }
+  ],
+  "info_before": {
+    "cpu_mhz": 240,
+    "heap_free": 241284,
+    "heap_largest": 151540,
+    "psram_size": 0,
+    "psram_free": 0,
+    "psram_largest": 0,
+    "flash_chip": 16777216,
+    "fs_total": 1441792,
+    "fs_used": 8192,
+    "stored": 0,
+    "where": "none"
+  },
+  "sram_max": {
+    "max_bytes": 138880,
+    "seconds_at_16k_i16": 4.34,
+    "store_full": 0
+  },
+  "psram_before_tools": "ERR no psram (Tools > PSRAM)"
+}

@@ -1,0 +1,49 @@
+{
+  "payload_bytes": 4608000,
+  "expected_crc": "4cabcf6d",
+  "info": {
+    "cpu_mhz": 240,
+    "heap_free": 288044,
+    "heap_largest": 233460,
+    "psram_size": 8388608,
+    "psram_free": 8350688,
+    "psram_largest": 8257524,
+    "flash_chip": 16777216,
+    "fs_total": 14548992,
+    "fs_used": 8192,
+    "stored": 0,
+    "where": "none"
+  },
+  "stream_board": {
+    "why": "end",
+    "frames_ok": 7201,
+    "bad_crc": 0,
+    "bad_len": 0,
+    "seq_gaps": 0,
+    "dup": 0,
+    "samples": 2304000,
+    "stored": 4608000,
+    "where": "psram",
+    "store_full": 0,
+    "features": 0,
+    "max_us": 0,
+    "avg_us": 0,
+    "uart_errors": 0,
+    "ms": 50841
+  },
+  "psram_crc": {
+    "where": "psram",
+    "n": 4608000,
+    "crc": 1286328173
+  },
+  "save_reply": {
+    "n": 4608000,
+    "us": 10234683,
+    "crc": 1286328173
+  },
+  "flash_crc": {
+    "where": "flash",
+    "n": 4608000,
+    "crc": 1286328173
+  }
+}
